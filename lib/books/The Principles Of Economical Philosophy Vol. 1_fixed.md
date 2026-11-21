@@ -1690,6 +1690,7 @@ from their own errors. So it is with Economics. The lamentable state in which it
 is at present does not arise from the nature of the thing itself, but from its
 method of treatment.
 
+
 By paying the same attention as Physicists have done to obtain true conceptions
 and axioms from reality itself, by proper methods, and not by arbitrary
 dogmatism; by proceeding step by step, definition by definition, axiom by axiom,
@@ -1924,7 +1925,10 @@ understood and applied that they may rather mark and distinguish them, than sepa
     Chancellor Bacon, who was the first to teach that to understand the
     processes of Nature we must consult, not the writings of Aristotle, but
     Nature herself, by judicious observations and well-contrived experiments,
-    was entirely ignorant that the same method was 
+    was entirely ignorant that the same method was applicable to moral and
+    political sciences, and that it would obtain the same success in them!"
+
+
 applicable to moral and political sciences, and that it would obtain the same
 success in them!”* Passing over, however, this extraordinary statement, he says:
 — “In Political Economy, as in Physics, and in everything else, men have made
@@ -2158,10 +2162,13 @@ that we may hope to remove this blot in the face of Science.”*
     science. The proper arrangement, for example, of a code of laws, depends on
     the same scientific conditions as the classifications in Natural History,
     nor could there be a better preparatory discipline for that important
-    function than the study of the principles of a natural arrangement, not only in the abstract but in their actual application to the class of
-    phenomena for which they were first elaborated, and which are still the best
-    school for learning their use.”† And again — “These aberrations in medical
-    theory have their exact parallel in politics.”‡
+    function than the study of the principles of a natural arrange-
+
+ment, not only in the abstract but in their actual application to the class of
+phenomena for which they were first elaborated, and which are still the best
+school for learning their use.”† And again — “These aberrations in medical
+theory have their exact parallel in politics.”‡
+
 
 18. Here, at last, we might hope that we had attained a solid foundation. The
     preceding extracts contain as explicit and distinct an acknowledgment as it
@@ -2623,7 +2630,6 @@ or General Principles.
     erroneous.
 
 
-
 15. Bacon says that there is a great and almost radical distinction between
     minds in regard to Philosophy and Science; that some are more apt to
     perceive the difference of things, and others the resemblances. This
@@ -3075,7 +3081,7 @@ fundamental conceptions of the science.
     is. He mentions the Carthaginian leather money, the Spartan iron money, the
     Ethiopian pebble money, and says that each of these was wealth in its own
     place, and the more anyone possessed of them in these places respectively,
-    the 
+    the more wealthy they would be.
 
 
 more wealthy he was. But they were of no use, and were not wealth anywhere else.
@@ -6151,20 +6157,26 @@ labour which is not exchangeable, and there are stupendous masses of
 exchangeable property — nay, in this commercial country enormously the greater
 portion — which is in no way whatever the produce of land and labour.
 
-It would be far too tedious to investigate separately every writer's definition
-of Wealth. To investigate Smith’s fully was due to the reputation of the Wealth
-of Nations. But the real points in debate are whether such things as services,
-labour, and the sciences, and also such properties as Credit, the Funds,
-Copyrights, and similar property are to be included under the title of Wealth.
-The better way will be to examine the opinions of some of the principal writers
-on each of these points separately and then to state the reasons which decide
-the question.
+It would be far too tedious to investigate separately every
+writer’s definition of Wealth. To investigate Smith’s fully was
+due to the reputation of the Wealth of Nations. But the real
+points in debate are whether such things as services, labour,
+and the sciences, and also such properties as Credit, the Funds,
+Copyrights, and similar property are to be included under the
+title of Wealth. The better way will be to examine the opinions
+of some of the principal writers on each of these points separately
+and then to state the reasons which decide the question.
 
-4.  The earliest definition of Wealth that we are aware of is that given by
-    Aristotle, Nicomachean Ethics, B. V., c. 1:—
+4.  The earliest definition of Wealth that we are aware of
+    is that given by Aristotle, Nicomac. Ethics B. V., c. 1: —
 
-Χρήματα δὲ λέγομεν πάντα, ὅσων ἡ ἀξία νομίσματι μετρεῖται.
-(And we call Wealth everything whose value is measured by money.)
+χρήματα δὲ λέγομεν πάντα, ὅσων ἡ ἀξία νομίσματι μετρεῖται.
+
+And we call Wealth everything whose value is measured by
+money.
+
+
+)
 
 Or rather we may say everything which is exchangeable, money itself being an
 exchangeable quantity.
@@ -6407,6 +6419,7 @@ have a good opinion of his chambers; this good opinion gives him the right to
 higher fees. This excess of profit is the revenue of a capital entitled
 reputation, and this capital is the fruit of the care and pains the advocate has
 taken during many years."
+
 
 It is true that Say has contradicted himself in other passages in the most
 extraordinary manner, which has given rise to all the confusion he has caused on
@@ -8015,7 +8028,7 @@ On the Definition of Money, Currency, Credit, Circulating Medium, Circulation.
 
 In the primitive ages of the world we have abundant evidence that there was no
 such thing as money. When persons traded they exchanged the products directly
-with one another. Thus we have, Iliad, vii., 468: —
+with one another. Thus we have, Iliad, vii., 472: —
 
 
 νῆες δ᾽ ἐκ Λήμνοιο παρέστασαν οἶνον ἄγουσαι
@@ -11002,7 +11015,7 @@ the doctrines of their religion. It is, on the contrary, evident that the
 greater number of missionaries or clergymen a nation maintains, the less it has
 to expend on other things: while the more it expends judiciously in keeping
 agriculturists and manufacturers at work, the more it will have for every other
-purpose. By the former it diminishes, ceteris paribus, its stock of material products; by the latter it increases them.
+purpose. By the former it diminishes, exteris paribus, its stock of material products; by the latter it increases them.
 
 "Unproductive may be as useful as productive labour; it may be more useful even
 in point of permanent advantage; or its use may consist only in pleasurable
@@ -11310,7 +11323,7 @@ have attained a very high repute as an Economist if his lectures delivered
 in 1769 had not been suppressed until 1804, says:— "In every age there has been
 an exchange of products for products reciprocally superfluous and necessary, of
 services for products, and of services for services." Thus Beccaria only treated
-of two species of Exchangeable Quantities, and of three kinds of exchange.
+of two species of Exchangeable Quantities, and
 
 
 But we have shewn that there are three species of
@@ -12835,5 +12848,1043 @@ undeniable inference is that Labour is not in any way whatever the Form, or the
 Cause, of Value; or even necessary to Value; and, in fact, in this commercial
 country the enormously greater proportion of Valuable Property is not the result
 of Labour at all.
+
+
+It only happens that in a great many cases labour is associated with Value, or
+is the ACCIDENT of Value — and how it is so will be a matter for subsequent
+inquiry.
+
+12. Now by the laws of Inductive Philosophy, if we could find a single case of
+    Value which was not the result of Labour, that single instance would alone
+    be sufficient to overthrow the doctrine that Labour is the sole Cause of
+    Value. But instead of one instance, we have adduced multitudes of cases. We
+    have shewn that the greater portion of valuable property is not even
+    associated with labour at all.
+
+In short, there never was any doctrine in science which has received such a
+crushing and overwhelming overthrow, as that Labour is the Cause of Value: and
+hence we see that that system of Economics which founds its ideas of Wealth
+and Value on Labour is utterly fallacious.
+
+318 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+13. The pertinacity with which some writers maintain that all value is due to
+    Labour, contrary to the evidence of the most glaring facts, is a strong and
+    striking instance of Bacon’s Aphorism¹ — “The human understanding when it
+    has once adopted an opinion (either as being the received opinion or as
+    being agreeable to itself) draws all things else to support and agree with
+    it. And though there be a greater number and weight of instances to be found
+    on the other side, yet these it either neglects and despises, or else by
+    some distinction sets aside and rejects; in order that by this great and
+    pernicious predetermination the authority of its former conclusions may
+    remain inviolate . . . But with far more subtlety does this mischief
+    insinuate itself into philosophy and the sciences: in which the first
+    conclusion colours and brings into conformity with itself all that come
+    after, though far sounder and better. Besides, independently of that delight
+    and vanity which I have described, it is the peculiar and perpetual error of
+    the human intellect to be more moved and excited by affirmatives than by
+    negatives; whereas it ought properly to hold itself indifferently disposed
+    towards both alike. Indeed in the establishment of any true axiom the
+    negative instance is the more forcible of the two.”
+
+14. In considering the preceding table, or enumeration of Quantities which have
+    Value, we observe that the whole class of Immaterial Quantities and the
+    whole class of Incorporeal Quantities have Value, but not Materiality. Hence
+    we see evidently that Materiality is not necessary to Value, it is only
+    accidentally associated with it in some cases.
+
+15. So also we observe that some things which have Value may last for ever, like
+    the land, statues, gems, &c.: other things may last a very long time, like
+    pictures, houses, &c.; others have a constantly diminishing degree of
+    permanence, or durability; others have only a very short degree of
+    permanence, such as food of various sorts: while others, such as theatrical
+    performances, and labour of all sorts, perish in the actual production.
+    Now among Bacon’s Prerogative Instances, he expressly mentions "Instances of
+    Ultimity or the Limit"² — or, as he says, "nor should extremes
+
+¹ Nov. Org., Book I., Aph. 46. ² Nov. Org., Book II., Aph. 34.
+
+§ 15, 16.] UTILITY NOT THE CAUSE OF VALUE. 319
+
+in the lowest degree be less noticed than extremes in the highest." This is the
+doctrine of the Law of Continuity, which says that what is true up to the limit
+is true at the limit; so things of Value are to be included in which the
+durability is 0, or which perish in the very act of production. Hence we see
+that Permanence, or Durability, is not necessary to Value, it is only the
+accident of Value.
+
+16. J. B. Say saw that the doctrine that all Value arises from labour is
+    untenable, and he placed the Origin, or Source, of Value in Utility;
+    although he has involved himself in many self contradictions, as we shall
+    have to shew hereafter.
+
+The doctrine that Utility is the Source, Origin, or Cause of Value, is in some
+respects more specious than that Labour is the cause of Value; because there are
+many useful things, like land, trees, cattle, which are not the result of Labour
+at all. But yet reflection will shew that it is liable to the same fatal objections 
+as that Labour is the cause of value. For it makes Value some quality of
+the thing itself, absolute and inherent, as Say says¹ — "Sans que leur utilité,
+leur valeur intrinsèque soit plus grande" — "Sa valeur réelle fondée sur son
+utilité," and therefore of course its value cannot vary so long as the quality
+remains the same.
+
+Many of the arguments which prove that Labour is not the Form, or the Cause, of
+Value are obviously applicable to the doctrine that Utility is the Form of
+Value.
+
+The doctrine that Utility is the cause of Value is more specious in this
+respect: that for a thing to be useful, it must be useful to some person. But
+then there is this fatal defect in the doctrine, that while the qualities of the
+thing itself remain exactly the same, the same thing may be useful at some times
+and not at others; and in some places and not in others; and to some persons and
+not to others. Thus some people smoke, others cannot endure tobacco; among a
+nation of smokers a cargo of tobacco would have value; among a nation of
+non-smokers it would have no value. Among a nation of wine drinkers the rich
+vintages of France and Germany have great value; but among Mohammedans who
+obeyed the precepts of their prophet, or a nation of teetotallers, these
+
+¹ Cours, pp. 58, 59.
+
+320 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+products would have no value. In the present state of society, cannon and
+military accoutrements and ironclads have great value; but if the whole world
+were to adopt the principles of the Society of Friends, these engines of war
+would have no value. A tureen full of train oil would be a great delicacy and
+highly prized among the Esquimaux, but it would probably not have the same value
+at the Lord Mayor’s dinner. So many nations esteem as delicacies what other
+nations loathe and abhor.
+
+Again many things may be highly useful and remain the same, and have a great
+value, when some better thing of the same nature comes out, and diminishes or
+destroys the value of the first things. Thus our sailing line of battle ships
+were considered the very acme of perfection. But steam came in, and in a short
+time the old sailing liners were of no more value than so much wood and iron.
+Our screw line of battle ships were then held to be the very ne plus ultra of
+invention; no one dreamed that any thing could go beyond them: but in a very
+short time another revolution took place, and ironclads superseded the screw
+liners; and the latter shared the fate which they had brought on the sailing
+ships. So railroads destroyed the value of coaching property: one book destroys
+the value of another: one invention destroys the value of another.
+
+So the same thing is of use in one place and not in another. An eight-oared
+outrigger is a very useful and valuable thing on the Thames; but of what use, or
+value, would it be in the Sahara?
+
+So however useful a thing it may be in itself, an excess of quantity may deprive
+it of value. Thus the common illustration of water. Nothing is more necessary
+and useful, but its excessive quantity deprives it of value. Corn is also most
+necessary, but it has often happened in agricultural countries which had no
+means of communication with others, that an excessive quantity of corn has been
+produced in some years, and has rotted in the ground for want of some people to
+eat it. So cattle and sheep are in themselves very useful things for human
+support, but in the Pampas of South America, and in Australia, in former times,
+they multiplied so far beyond the powers of the people to consume them that
+the cattle were of no value beyond that of their hides, and the sheep of no
+value except to boil down into tallow. It has long ago been observed that many
+things of no utility
+
+§ 16.] UTILITY NOT THE CAUSE OF VALUE. 321
+
+have enormous Value; and indeed instances of this are so numerous and have
+been so often quoted, that it is quite superfluous to cite them. And indeed it
+would be difficult to say what the "Utility" is of a very large portion of
+things that have value.
+
+A very little reflection will shew that utility is so vague an expression that
+it cannot be made the basis of value. But there are also a great many things
+which have value, to which it would be a great debasement of the word utility to
+apply it to them at all. The depraved tastes and licentious appetites of too
+large a portion of mankind confer a Value upon things of the most noxious and
+mischievous nature. In former times there was undoubtedly, and even now there
+would be, unless suppressed by the stern rigour of the Law, a large sale for low
+and licentious literature and pictures. It is impossible to deny that such
+things have Value, and are Wealth, as long as there is a sale for them, as much
+as the most excellent things: but would any one debase the word utility by
+applying it to them? And yet while such masses of abomination meet a ready and
+large sale, no Economist can refuse to class them as wealth.
+
+Value, then, like Colour and Sound, exists only in the Human Mind. There is
+neither Colour, nor Sound, nor Value in nature. To say that a thing is useful is
+entirely the result of a certain state of mind. Dugald Stewart has some very
+pertinent remarks on a similar subject¹ — “To this reference of the sensation of
+colour to the external object, I can think of nothing so analogous as the
+feelings we experience in surveying a library of books. We speak of the volumes
+piled up on its shelves, as treasures or magazines of the knowledge of past
+ages; and contemplate them with gratitude and reverence, as inexhaustible
+sources of instruction and delight to the mind. Even in looking at a page of
+print, or of manuscript, we are apt to say, that the ideas we acquire are
+received by the sense of sight; and we are scarcely conscious of a metaphor,
+when we employ this language. On such occasions we seldom recollect, that
+nothing is perceived by the eye but a multitude of black strokes drawn upon
+white paper, and that it is our own use of the word Value, a high value can
+purchase a high value, and that it will be very acquired habits which
+communicate to these the whole of that significancy whereby they are
+
+322 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+distinguished from the unmeaning scrawling of an infant or a changeling. The
+knowledge which we conceive to be preserved in books, like the fragrance of a
+rose, or the gilding of the clouds, depends for its existence on the relation
+between the OBJECT and the PERCIPIENT MIND; and the only difference between the
+two cases is, that in the one, this relation is the local and temporary effect
+of conventional habits; in the other, it is the universal and unchangeable work
+of nature.¹ The art of printing it is to be hoped will in future render the
+former relation, as well as the latter, coeval (sic; coequal?) with our species;
+but in the past history of mankind, it is impossible to say how often it may
+have been dissolved. What vestiges can now be traced of those scientific
+attainments which, in early times, drew to Egypt, from every part of the
+civilized world, all those who were anxious to be initiated in the mysteries of
+philosophy? The symbols which still remain in that celebrated country, inscribed
+on eternal monuments, have long lost the correspondent minds which reflected
+upon them their own intellectual attributes. To us they are useless and silent,
+and serve only to attest the existence of arts of which it is impossible to
+unriddle the nature and the objects.
+
+Variis nunc sculpta figuris Marmora trunca tamen visuntur, mutaque nobis Signa
+repertorum tuimur, cecidere reperta.
+
+What has now been remarked with respect to written characters may be extended
+very nearly to oral language. When we listen to the discourse of a public
+speaker, eloquence and persuasion seem to issue from his lips; and we are little
+aware, that we ourselves infuse the soul into every word that he utters. The
+case is exactly the same when we enjoy the conversation of a friend. We ascribe
+the charm entirely to his voice and accents; but without our co-operation its
+potency would vanish. How very small the comparative proportion is which in such
+cases the words spoken contribute to the intellectual and moral effect, I have
+elsewhere endeavoured to shew.”
+
+Similar remarks apply very strongly to the word Utility.
+
+¹ It is scarcely necessary to remind our readers that since Stewart wrote this,
+a series of illustrious men, beginning with Young and Champollion, have
+unriddled the nature and objects of these mysterious symbols; and thus the
+percipient minds are again brought into relation with these signs which are now no
+longer silent and useless.
+
+§ 16, 17.] UTILITY NOT THE CAUSE OF VALUE. 323
+
+Whether an object has utility depends entirely on the habits of feeling and the
+percipient mind of the person with whom it is brought into relation. While things remain in
+all respects the same, the fashion or desire for them changes. Things rise and
+fall in value, without undergoing any change in themselves — the change is in
+the mind of the public. It is according to the state of the percipient mind that
+Value is shed upon, or dies off from, any object. Locke, in the same essay in
+which he ascribes the value of land to labour, says, § 40 — "Gold, silver and
+diamonds are things that fancy or agreement hath put the value on, more than
+real use, and the necessary support of life." Also — "The invention of money and
+the tacit agreement of men to put a value on it." Now it is contrary to true
+science to make Labour the cause of Value in some cases, and fancy or agreement, 
+in others. That destroys the generality of the science. We must search for
+some single cause, which is the cause in all cases whatever.
+
+17. Seeing, then, that Labour and Utility altogether fail to stand the test of
+    being the Cause of Value, what remains? The only thing which ancient
+    writers, Aristotle, the author of the Eryxias; the Roman Lawyers; in modern
+    times, the Physi crates, Smith, Condillac, Whately, Bastiat, J. B. Say,
+    and many others have observed — Exchangeability. And what does
+    exchangeability depend upon? If I offer something for sale, what is
+    necessary in order that it may be sold? Simply that some one else should
+    demand it. Aristotle said long ago that it is χρεία, or Demand, that binds
+    society together.
+
+
+Here it is quite clear that we have now got the true Source, or Origin, or Cause
+of Value. It is Demand. Value is not a quality of an object, but an affection of
+the mind. The sole Origin, Source, or Cause, of Value is Human Desire. When
+there is a Demand for things, they have Value: when the Demand increases (the
+Supply being supposed the same), the Value increases; when the Demand decreases,
+the Value decreases: and when the Demand altogether ceases, then Value is
+altogether gone.
+
+It is Demand which discriminates between the diamond and the rubbish, the pearl
+and the shell. It is because some people demand cigars, that among them cigars
+have value: and because
+
+324 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+other people do not demand them, that among them cigars would have no value.
+
+It is the intensity of Demand which confers such enormous value on the ground in
+the heart of London; and the gradually diminishing demand which makes land less
+valuable as the distance from the centre increases.
+
+What is it that gives value to the produce of the farmer? It is the demand of
+the people for food and clothing, and their readiness to give something in
+exchange for its products. If it were possible to imagine that the people should
+cease to require food and clothing, or should they change their tastes, and
+require such food and clothing as could not be produced in England, then the
+value of the land would immediately die off; unless the products were exported
+to exchange for the products of other countries.
+
+It is perfectly clear, therefore, that though much labour has been bestowed on
+the land, and the land has great value, that Labour is not the Cause of the
+Value of the Land. But men, knowing that people will want food and clothing,
+invest their money, and bestow their labour, upon the land to produce something
+that is wanted by men. They sow corn and rear cattle, because they expect that
+there will be a permanent demand for such products. But if the people were to
+become vegetarians, where would the value of the cattle and flocks be?
+
+So in the same way it is the wants and desires of men that cause others to
+invest their money and labour in any pursuit whatever, and which gives value to
+that product.
+
+So men invest their labour and money in acquiring a knowledge of Law, because
+they expect that legal differences will arise among men, and that such services
+will be wanted; but if they obtain no employment, their labour has no value.
+
+So other men invest their labour and money in acquiring a knowledge of medicine
+and surgery, because they expect that men will be assailed by diseases, and
+exposed to accidents, and require their services; but if there were no diseases
+and no accidents, where would the value of their labour be?
+
+And the same thing is true of each of the professions in succession: men devote
+their labour to acquire a knowledge of architecture, painting, sculpture, civil
+engineering, &c., because they expect that other men will want and be willing to
+pay for
+
+§ 17.] DEMAND THE SOLE CAUSE OF VALUE. 325
+
+such services. It is the demand of the community, and that only, which confers
+value on them. And if the demand of the public were to cease, the whole value of
+the labour of those who had devoted themselves to their acquisition would be
+lost.
+
+The value of the land solely arises, as we have seen, from the demand of men for
+its products. And as this demand by the very physical constitution of men is
+permanent, the land is a source from which an annual revenue springs: and the
+value of an estate in land is found by finding the present value of all the
+annual revenue for ever according to certain rules.
+
+But this conception may be generalized. And we may affirm that if men require
+any service continuously, and will pay to obtain it, the annual revenue, or the
+sum paid annually to obtain these services, may be capitalized, and form a great
+estate.
+
+Thus the desire, or demand, of men for Law, for Medicine, for Engineering, for
+the Military and Naval Services, and for Art and Literature, for professions and
+trades of all sorts, constitute each of them a great estate, all deriving their
+value from one great common principle — the wants of mankind, and their
+willingness to pay for their products. And as it is this desire, or demand,
+which calls them into existence, and confers value on them, so a cessation of
+this desire, and the cessation of the willingness to pay for their products,
+would immediately annihilate their value.
+
+If men ceased to care for art of all sorts and literature, the whole literary
+and artistic estates would immediately cease to exist. If men inaugurated the
+reign of universal peace, those great estates, the military and naval
+professions, would immediately cease to exist. During the reign of George III.,
+the fashion for bobwigs and steel shoe buckles suddenly ceased. Those trades
+were immediately dissolved, all the capital invested in them was suddenly
+dissipated, causing dire distress. And the very same thing is true of all trades
+and manufactures of all sorts. It is the demand for their products which gives
+them value, and constitutes them capital. Hence every new want and every new
+desire of men calls into existence, and creates, new capital; every change of
+fashion, every extinction of a want or desire, extinguishes capital.
+
+And each of these great estates, the land and material products; the law;
+medicine; art and literature; scientific, trading,
+
+326 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+and manufacturing knowledge, is transmissible and inheritable. No doubt they are
+transmitted in different ways, but still the general principle is true. In each
+of the incorporeal estates, especially the professions, or trades, in
+manufactures, there are accumulated hoards of knowledge, which are augmented by
+each succeeding generation and transmitted just as much as material products
+are, and are Wealth, or Economic Quantities, just as much as material products,
+and will continue to be so, so long as men continue to want and to pay for them.
+
+And the money and labour men spend in acquiring their knowledge, and cultivating
+their skill in a useful profession, is in all respects, Capital, just as much as
+money and labour expended in tilling the ground, or invested in any material
+product; as we have already shewn is admitted by Smith to be so, although the
+contrary is generally supposed.
+
+We have already seen how erroneous the doctrine is that Labour is the Cause of
+Value. It is perfectly evident that it is Value, or Demand, which is the Cause
+of, or Inducement to, Labour.
+
+The tribunes of the Commons enunciated the true doctrine long ago:¹ — "Eo
+impendi laborem ac periculum... magna praemia proponantur."
+
+Boisguillebert saw this most clearly: he says:² — "Consumption (Consommation, or
+Demand) is the principle of all Wealth" — "All the revenues, or rather all the
+riches in the world, both of a prince and his subjects, only consist in
+consumption (consommation); all the most exquisite fruits of the earth, and the
+most precious products, would be nothing but rubbish, if they were not consumed
+(consommés, demanded). This it is which makes the most fruitful countries which 
+are not inhabited, and consequently not cultivated, on account of the small
+number of men, to be almost entirely useless to their prince. Also, if although
+these countries are filled with subjects fit to give value to the gifts of
+nature, it is their interest to consume (consommer, demand) nothing; or if they
+are not in a position to do so, neither the country nor the prince are richer
+than if they had ever so little."
+
+So again,³ he shews that the increase of national revenue is
+
+¹ Livy, B. IV., ch. 35. ² Factum de la France, ch. 6. ³ Le Détail de la France,
+c. 19.
+
+§ 17.] DEMAND THE SOLE CAUSE OF VALUE. 327
+
+proportional, not to the increase of the sum of money, but to the progress of
+consumption (consommation, demand).
+
+So Hume says:⁴ — "Our passions (desires, or Demand) are the only causes of
+Labour."
+
+The Italian Economists are very clear and consistent in shewing that human wants
+and desires are the causes of all Value. Genovesi⁵ clearly points out that the
+words used indiscriminately, prezzo, pregio, stima, valuta, valore, are words of
+relation and not absolute, and that they are not applied to intrinsic qualities.
+That, though money is the apparent or proximate measure, the ultimate measure to
+which not only things, but their price, is referred is man himself. Nothing has
+value where there are no men, and the very things which have a low price where
+men are few, have a very high price where there are many people. And this is the
+reason why things and services have a much higher price in the capital than in
+distant provinces.
+
+"Men however do not give value to things or services, unless they want them.
+Hence our wants are the first source of the value of all things, and price is
+the power to satisfy our wants. The wants of men are of three kinds; those of
+pure necessity: those of pleasure: and those of luxury." Genovesi then traces
+the origin of these wants or demands. He says that nothing has value except in
+relation to these wants; and the value of things is proportional to the power it
+has to satisfy our wants. Genovesi then shews how prices are always determined
+by Supply and Demand: and, after investigating this with great ability, he
+concludes by saying (1) The wants of men are the first source of the value of
+everything, and all labour. (2) The price of the same thing as corn, oil, &c.,
+is always in the ratio of the desire and the quality directly, and the supply
+inversely. And then he says Value is the child of Demand.
+
+So Beccaria says:⁶ — "Value is a substance which measures the estimation in
+which men hold things."
+
+So Verri⁷ shews that it is the wants of man which give rise to commerce, and as
+their ideas and wants increase so does commerce increase. Nations which increase
+their wants increase their power and their happiness. Desire, or demand, incites
+man
+
+⁴ Essay on Commerce. ⁵ Lezioni di Economia Civile, part ii., ch. 1. ⁶ Del
+disordine, e de' rimedj delle monete, nello stato di Milano. ⁷ Meditazioni sulla
+Economia Politica.
+
+328 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+to commerce. Commerce requires demand and abundance — desire for the merchandize
+sought, and abundance to give in exchange for it; and as a nation progresses
+from the few and simple wants of the savage state to new wants and necessities,
+it must proportionally increase its annual production, so that it may have
+enough beyond its annual consumption to purchase foreign goods. They then
+require something to ascertain the equality between what they give and what they
+receive. Value is a word which denotes the estimation which men make of a thing.
+Verri also shews that all variations in price proceed from variations in supply
+and demand.
+
+We have already shewn that the Physiocrates made all Value proceed, or arise,
+from Demand: and they shewed that things which remained without demand
+(consommation) were without value.
+
+Condillac is also very clear and explicit on this subject. He says:⁸ — "This
+esteem is what is called Value" — "Since the value of things is founded on the
+want of them, or the demand, it is natural that a want more strongly felt gives
+things a greater value: and a want less felt gives them less value. The value of
+things increases with their scarcity, and decreases with their abundance. It may
+even, on account of this abundance, decrease to nothing. A superfluity for
+example will be without value, whenever we can make no use of it.
+
+It is therefore carefully to be observed that value does not depend upon the
+absolute qualities of anything. Water is an absolute necessary, but we only
+require a certain amount of it. More than this certain quantity is of no use,
+and therefore of no value. So it has often happened that in agricultural
+countries the crops have been extraordinarily abundant, much more than
+sufficient to supply the people, but from want of means of communication, they
+were unable to exchange them away for something else, and so they have lain and
+rotted on the ground. In these cases the quality of the corn was exactly the
+same, one portion was the result of labour as much as the other, but it was not
+required, and therefore it was not wealth. In a similar way the cattle
+introduced by Europeans into the Pampas multiplied so enormously, that the
+scanty population could not consume them, and they had no value except for their
+hides."
+
+⁸ Le Commerce et le Gouvernement, ch. 1.
+
+§ 17, 18.] DEMAND THE SOLE CAUSE OF VALUE. 329
+
+In Australia, some years ago, sheep increased so much beyond the demand for
+them, that they were of no value except to boil down into tallow. But lately
+they have discovered a method of preserving beef and mutton in tins so as to be
+able to be exported to England. Thus, these flocks will now acquire an immense
+value, and become a source of boundless wealth to the Australians, by being
+exported to England and purchasing all sorts of things they may require in
+England.
+
+Condillac then observes — "A thing has not value because it has cost much, as is
+commonly said; but people bestow expense on it because it has Value." i.e.,
+there is a demand for it. — "But some have been led to regard Value as an
+absolute quality, which is inherent in things independently of the opinion we
+have, and this confused notion is a source of bad reasoning. We must remember
+that though things have only a value because they have qualities which make them
+useful to us, they have no value for us, if we do not know that they possess
+these qualities. —
+
+"As soon as we want a thing it has value, and only for that reason." Condillac
+then shews how that which was not wealth becomes wealth by exchange: and how the
+wants of mankind as they increase give rise to the arts, and how the arts
+increase the mass of wealth.
+
+18. We have seen that even Smith, who is commonly supposed to have founded all
+    his ideas of Wealth and Value upon Labour, says that if the product is not
+    exchangeable it is not wealth: which shews that, after all, he made
+    exchangeability the real test of Value. Now it is evident that the
+    exchangeability of two products can only proceed from reciprocal Demand.
+
+Smith, who in the commencement of his work filled his readers' minds with the
+notion that Labour is the cause of value, has in one passage seen that the truth
+is just the opposite. Speaking of the vine,* he observes that it "is more
+affected by the difference of soils than any other fruit tree. From some it
+derives a flavour which no culture or management can equal, it is supposed, on
+any other. This flavour, real or imaginary, is sometimes peculiar to the produce
+of a few vineyards: sometimes it extends through the greater part of a large
+province. The whole quantity of such wine that is brought to market falls short
+of the
+
+330 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+effectual demand, or the demand of those who would be willing to pay the whole
+rent, profit, and wages necessary for preparing and bringing them thither,
+according to the ordinary rate at which they are paid in common vineyards. The
+whole quantity therefore can be disposed of to those who are willing to pay
+more, which necessarily raises the price above that of common wine. The
+difference is greater or less, according as the fashionableness or scarcity of
+the wine render the competition of the buyers more or less eager. Whatever it
+be, the greater part of it goes to the rent of the landlord. For though such
+vineyards are in general more carefully cultivated than most others, the high
+price of the wine seems to be, not so much the effect, as the cause of this
+careful cultivation."
+
+
+Now it is easy to see that this last sentence is entirely antagonistic to the
+whole of the rest of the system of Smith and Ricardo, and both doctrines cannot
+be true. In their general system they make it appear that Labour is the cause of
+Value: but here Smith has seen and acknowledged that it is Value which is the
+inducement to Labour. Now it is no more possible in Economics to adopt one of
+these doctrines to explain some phenomena, and to adopt the other doctrine to
+explain other phenomena, than it is in astronomy to explain some phenomena by
+the Ptolemaic hypothesis, and other phenomena by the Copernican: or in optics to
+explain some phenomena by the Corpuscular hypothesis, and other phenomena by the
+Wave theory. One or other doctrine must be universally true. It is perfectly
+clear that the latter doctrine is the true one, and the rest of the system is
+fallacious.
+
+So Whately says:¹ — “In this as in so many other points in Political Economy,
+men are prone to confound cause and effect. It is not that pearls fetch a high
+price because men have dived for them; but, on the contrary, men dive for them
+because they fetch a high price.”
+
+So also J. B. Say, who adopts the doctrine that Utility is the basis of Value,
+says² — “Riches can only be valued by an exchange, by means of which their
+value is stated. You see that wealth does not depend on the species of the
+things or on their physical nature, but on a moral quality which every one
+
+¹ Lectures on Political Economy. ² Cours, i., 1.
+
+§ 19, 20.] DEMAND THE SOLE CAUSE OF VALUE. 331
+
+calls their value.” And he also says³ — “Value is purely a moral quality, and
+appears to depend on the fugitive and changeable will of men.” And he elsewhere
+says that Demand is the first foundation of all value. Now it is strange indeed
+that so able a writer could not see the incongruity in making Value to be, in
+one place, the qualities of an object, and in others, a moral quality of the
+mind.
+
+So also Bastiat places the source of Value entirely in the mind. He says⁴ —
+“Exchange does more than state and measure values, it gives them existence” —
+“The idea of Value came into the world the first time a man said to his brother:
+Do this for me, I will do that for you: they agreed upon it: because then it
+might for the first time be said, the two services exchanged were equal (se
+valent). . . . We labour to support, clothe, shelter, light, heal, protect, and
+instruct each other. Thence reciprocal services. We compare these services, we
+discuss them: we estimate their value: thence comes Value.”
+
+19. Hence we see that Demand is the sole Origin, Source, and Cause of Value. It
+    is Demand, or Consumption, and not Labour which gives Value to a product. It
+    is not the Labour which gives value to the product, but the Demand for the
+    product which gives value to the Labour. Hence it is not Labour which is the
+    Cause of Value, but it is Value which is the Cause of, or Inducement to,
+    Labour.
+
+Value then in its true sense signifies an Affection of the Mind, and not a
+Quality in an object, either natural, or the result of labour. The usual phrase
+is “I value so and so.” It is the force of attraction between the mind and some
+external object. But an impotent desire of the mind, not manifested by any overt
+act, is not an Economical phenomenon. In order to enter into the science of
+Economics something must be done. But even the desire of a single mind is not
+sufficient to produce an act. A man may have things he wants to sell, but if no
+one will buy them, they have no value. He may wish to possess things offered for
+sale by others, but if they do not want, and will not take in exchange, what he
+offers, no exchange can take place. In order to constitute an exchange two
+persons must each produce something, and each must want what the other
+
+³ Considerations Générales. ⁴ Harmonies Economiques, De la Valeur.
+
+332 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+produces. And it is the reciprocal desire of each for the product of the other
+that gives rise to an exchange. Hence the concurrence of two minds is essential
+to produce an exchange, or an Economic phenomenon. Each one will try to give as
+little as he can of his own product, and get as much as he can of the other’s
+product. Hence when the exchange ultimately takes place, the quantity exchanged
+by each measures the intensity of his desire to obtain possession of the product
+of the other. And hence the Quantity given by each is called the Value of the
+other.
+
+20. All production is founded upon speculation. Producers find out or think of
+    what other people want, and then they produce. A constant supply of some
+    things is wanted. Inventors hope that they may excite or create a desire,
+    but it is no reason that people will buy, because others produce; and if
+    none want or will buy what is produced, such an article has no value. All
+    production, then, is founded on speculation, varying through all degrees of
+    prudence, certainty, and risk. All producers speculate that there will not
+    only be buyers who will want their products, but will want them to such a
+    degree of intensity as to be willing to pay a sum at least sufficient to pay
+    the cost of production, and a profit besides, sufficient to remunerate them
+    for their time and trouble. Now, the powers of consumption generally
+    speaking are limited, but in most cases the powers of production are more
+    easily extended, and the amount of value, or the price, depends upon the
+    proportion between the production, or the supply, and the number of
+    persons who are willing to give an adequate price, or the consumption, and
+    hence production must always be adjusted to consumption, and not the
+    reverse. Hence, also, we have this fundamental truth that Speculation is the
+    Mother of Production, but Demand is the Origin of Value.
+
+21. Labour is in no case, whatever, the cause or foundation of value. No amount
+    of Labour, or cost of production, can ever bestow or ensure value. In all
+    cases whatever, it is because articles have great value, that great labour
+    or great expense is expended in producing them. It is, then, universally the
+    Result, and the result only, which has value, whether that
+
+§ 19-22.] DEMAND THE SOLE CAUSE OF VALUE. 333
+
+result be obtained by great or by little labour: although it is undoubtedly
+true, that valuable results are often associated with great labour or expense.
+Nevertheless, we must rigidly guard ourselves from thinking that it is the
+labour that confers the value. An able and skilful man may obtain a result of
+great value with comparatively little labour, and an inferior man may bestow
+many times the amount of labour, and never attain so valuable a result. No class
+of persons are so apt to estimate the value of a thing by the labour it has cost
+them as authors, and consequently it is a very common remark that authors are
+generally the worst judges of the relative value of their own performances.
+Archbishop Whately cautions an intended writer of the History of Logic thus, “he
+should possess the power of rightly estimating each according to its intrinsic
+importance, and not (as is very commonly done) according to the degree of
+laborious research it may have cost him.” And this remark is of universal
+application.
+
+22. We must also be on our guard against admitting a specious form of
+    expression which J. B. Say uses — “Thus, without examining yet, why olive
+    oil is worth 30 sous a pound at Marseilles, and 40 sous at Paris, I say that
+    he who sends it from Marseilles to Paris adds 10 sous to the value of each
+    pound of oil.”¹ “Products successively increase their value in passing
+    through the hands of their different producers.”² It is never the producers
+    that confer value, but the consumers; it is each successive consumer that
+    confers the value. If it was the cost of transport that added to its value,
+    it would necessarily follow that to send it back again from Paris to
+    Marseilles would still further add to its value, and to send it backwards
+    and forwards twenty times ought to add twenty times the cost to its value.
+    The truth manifestly is that people incur the cost of transport because they
+    expect that the difference of the value between the two places will repay
+    the cost; but no cost of transport can really add to its value. Thus a
+    Library or Museum may be brought up to London from the Country for sale, but
+    the expenses of the transport do not add to the value of the books, but
+    they are brought up to London because it is expected that their higher value
+    in London will repay the cost of bringing them there.
+
+¹ Économie Politique, p. 101. ² Ibid., p. 631.
+
+334 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+To exemplify, and still further to enforce, the truth of this principle, we may
+take the case of diamonds and other precious stones. Their value depends
+entirely upon their rarity, and the extreme desire of rich persons to possess
+them, and has no appreciable relation to the labour of finding them. They have
+acquired a certain estimation in the eyes of men for certain reasons, and they
+are scarce, and it flatters the pride of men to be the possessors of rare
+articles. The finding of diamonds is a great hazard, and they are only found in
+a few places, and of certain sizes. If a few persons were to be so fortunate as
+to discover a few hundreds of diamonds of large size, their value would be
+immensely diminished all over the world; nor would it be possible to assign what
+proportion the labour of producing them would bear to their price. On the other
+hand, were a million of men to devote themselves to search for them, and if
+they searched in vain, and found none, that circumstance would not have the
+smallest effect in raising the value of a single diamond. So that the real truth
+is, that men are willing to devote themselves to search for diamonds, because
+they are of great value when found. A diamond is not valuable because a great
+deal of labour has been bestowed on finding it, but a man searches for diamonds
+because, though he may only find one at rare intervals, the value of it when
+found is so great, that it will repay him for a long course of unsuccessful
+labour. Thus, also, pearls are not dear because so many fishermen seek for them,
+but so many fishermen labour to find them, because they are highly esteemed, and
+rich people are willing to pay high prices for the pleasure of possessing them. Hence, we
+may say, that it is true of diamonds and pearls, and all that class of
+productions, that a great deal of labour is bestowed on producing them, because
+a high price is given for them; and that it is a mistake to say that a high
+price is given for them because a great deal of labour is bestowed on producing
+them. Sydney Smith was in a fever of anxiety to sell some jewels he had, to set
+up house, lest mankind should awake from their folly and refuse to buy these
+glittering baubles. No examples can be taken better than these to show the total
+want of any necessary relation between labour and value.
+
+23. An attentive consideration of this last example is of the utmost importance,
+    and is of universal application in Political Economy. We observe that the
+    quality of the diamond is not in any way affected by the quantity of labour
+    bestowed on finding it. A diamond of the first water may be found after a
+    search of five minutes; a search of as many days, months, or years, may only
+    be rewarded by finding a very inferior one. But yet the result of the lesser
+    amount of labour may be far more valuable than the result of the greater
+    amount. This is a universal truth in Economics. In all cases it is the
+    result, and that only, which is looked to, wholly independent of the labour
+    by which it has been arrived at.
+
+24. The clear understanding that it is Demand, and not Labour, which is the sole
+    cause of Value, and the basis of Wealth, gives the true and simple solution
+    of the question which so long puzzled the world. Cicero and Luther were
+    wholly unable to understand how a person could gain in an exchange, except
+    by robbing the other. It was the universal doctrine before the first school
+    of Economists, that what one side gained, the other lost. The Physiocrates
+    however maintained that in an exchange neither side gained, and that it was
+    an exchange of equal values. They saw that each product was valued in money
+    at the same sum; and therefore they maintained that neither side could gain.
+    Nor was it easy to see the fallacy of this reasoning, although a little
+    reflection on the facts must have shewn them that nations became enriched by
+    commerce. Still less is it easy to see the fallacy, if we adopt the doctrine
+    of the second school of Economists that all value depends upon the quantity
+    of labour bestowed upon a thing. For if the Value is exclusively determined
+    by quantity of Labour, it is only an exchange of equal value.
+
+But when we firmly grasp the principle that Demand is the sole cause of Value,
+and that no Labour can give value to a product, whatever its qualities be, which
+is not wanted, the solution of the problem is obvious and simple.
+
+A shoemaker perhaps, makes 50 pairs of shoes; but he is not a centipede, and
+therefore he does not want 50 pairs of shoes: therefore all the shoes he makes
+above his own requirements are so much labour thrown away, without any result.
+These superfluous pairs of shoes are no more wealth than the corn which we spoke
+of before, as rotting on the ground for want of some one to consume it.
+
+A glovemaker makes 50 pairs of gloves: but he is not Briareus: therefore he does
+not want 50 pairs of gloves: therefore as in the former case, all the gloves he
+makes above his own requirements are so much labour thrown away without any
+return.
+
+A tailor makes 50 coats; but he has no use for so many; consequently all the
+labour and materials used in making them are utterly wasted and thrown away.
+
+A farmer grows corn upon 500 acres of land, and has a herd of 100 cattle: but
+his family and dependents cannot eat the corn grown upon 500 acres, nor 100
+cattle: therefore all the corn he grows, and the cattle he rears, above his own
+and his family's wants, is just so much labour and expense thrown away.
+
+An author does not want more than a very few copies of his own work. The vainest
+author does not want 1,000 copies of it. Hence all copies printed above those
+sufficient to satisfy his wants, are so much labour and money thrown away.
+
+And so on through the whole catalogue of producers and products. If a man
+bestows labour upon producing what he does not want, it is so much labour thrown
+away without any return.
+
+But the shoemaker, the glovemaker, the farmer, the author, and all other
+producers as above, cannot live on their own products solely. The shoemaker
+wants gloves, food, clothes, books, &c. The glovemaker wants shoes, food,
+clothes, books, &c. The farmer wants shoes, gloves, clothes, books, &c. The
+tailor wants shoes, gloves, food, books, &c. The author cannot live on the fumes
+of self-incense; he requires shoes, gloves, clothes, food, &c. Hence each
+producer begins to exchange the superfluity of his own produce for the
+superfluity of each of the others; the shoemaker exchanges some of his shoes for
+gloves; others of his shoes he exchanges for clothes; others for food, and so
+on, for any other products he may require. Similarly each of the other producers
+exchanges some of his products for others he requires. Hence Demand arises for
+the products of each producer which were before without demand, and without
+value. It is the demand of the shoemaker for gloves which gives value to the
+gloves of the glovemaker, which were superfluous and not wanted by him. Hence,
+by means of this exchange, the labour of each producer has brought him something
+he does want, and which he does value; instead of something
+
+
+[§ 24, 25.] DEMAND THE SOLE CAUSE OF VALUE. 337
+
+he does not want. And it is this reciprocal Demand, or Consumption, which gives
+value to each product in succession. The labour of the shoemaker now produces
+him gloves, clothes, food, books, and any other product he may want, and
+therefore Value. Each producer has therefore got something he does want, instead
+of something he does not want; and hence each side has gained, or got a reward
+for his labour.
+
+25. Some persons indeed consider that it is an inadequate account to say that
+    Value originates in Demand, but that the Economist should go further, and
+    investigate the causes of Demand. But this would be a great error. This
+    would introduce the whole of Psychology into Economics. It would be as great
+    an error in the mental, or subjective, department of the subject, and of a
+    similar nature, to what it would be in the external, or objective,
+    department, to investigate the whole processes of agriculture and commerce.
+    An Economist, qua Economist, has no more to do with the causes which operate
+    on the mind to produce Demand, or Value, than an Astronomer, qua Astronomer,
+    has to do with the metaphysical cause of gravity. An Astronomer's business
+    is to discover the Laws of the Phenomena, the motions of the heavenly
+    bodies, and there the science ends. What may be the cause of the Law of
+    Gravity is another and a higher consideration. Similarly Economics
+    rigorously excludes all considerations of the preparation and cultivation of
+    the mind which produces the desire, or the Demand, equally with all
+    considerations of the preparation and cultivation, or manufacture, of the
+    product. The considerations which produce Demand, or Value, are the province of
+    the Moralist; the processes of agriculture and manufacture are the province
+    of the farmer and the manufacturer. Economics deals only with the desire, or
+    the Demand, which is the cause of Value, and the product which is the
+    subject matter of Value.
+
+26. The clear conception that it is Demand, or Consumption, and not Labour,
+    which is the principle of Value and of Wealth, shews how mistaken are those
+    demagogues who go about flattering the working classes and telling them that
+    they are the producers of all wealth, with a view to rising into public
+    importance by their means. It is not the Producer but the Consumer
+
+338 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+who causes a thing to be Wealth; and all the labour of the working classes would
+be thrown away if they could find no one to demand or consume it. Each class of
+society, therefore, is necessary to the other. If, therefore, a man has nothing
+to offer for sale but his labour, so far from being at enmity with, or hostile
+to, the wealthy classes, he ought to wish for the greatest number possible of
+rich people to demand the products of his labour.
+
+27. When Locke said that the differences of value of agricultural land were due
+    to labour, in which he has been followed by so many Economists, it is a
+    striking example of Bacon's remark — "For no man can rightly and
+    successfully investigate the nature of a thing in the thing itself," — but
+    must vary his observations, and appeal to all sorts of experience. When
+    Locke and his train of followers point to the smiling harvests and vintages,
+    and assert that the cause of the differences of the value of the land is
+    labour, they should remember that the cause of the difference of value in
+    agricultural land must be the cause of the differences of value in
+    everything else: and we point to the differences in the value of different
+    parts of the ground on which London stands, and ask—Are these differences of
+    Value due to Labour? When this school of Economists point to manufactures of
+    all sorts, watches, furniture, clothes, &c., etc., and say that their value
+    is due to labour, we place before them the accounts of the Bank of England,
+    which on the 4th October, 1872, stood thus; as made up in the old form.
+
+LIABILITIES. Notes Issued . . . £37,589,360 Public Deposits . . 8,842,382 Private Deposits
+. . £19,004,036 . . . 55,135,778
+
+ASSETS. Securities . . . . £38,091,424 Coin and Bullion . . £21,156,452 . . . 59,247,876
+
+Now we observe that one side amounting to £56,435,778 consists wholly of
+liabilities or Credit, and of the other side, £21,156,452 consists of money, and
+£38,091,424 of liabilities or Credit. The liabilities or Credit, however, is
+valued exactly as if it were so much money. Now we ask what is the cause of
+
+^1 Distributio Operis.
+
+[§ 26, 27.] DEMAND THE SOLE CAUSE OF VALUE. 339
+
+the value of this Credit? Is it Labour? When some Economists point to a large
+amount of material commodities, the produce of labour and of great value, we
+point to a table given by Mr. Mill shewing the amount of Bills of Exchange
+created in Great Britain
+
+In 1837 - - £455,084,445 1838 - - 465,504,041 1839 - - 528,493,842
+
+and ask what is the cause of the value of this enormous mass of Credit, which of
+course is but small compared to the Credit created now? Is Labour the cause of
+its Value?
+
+28. As we ascend Father Thames, passing by Putney, Hammersmith, Kew, Richmond,
+    Kingston, Eton, Oxford, &c., we find the river banks crowded with
+    exquisitely built boats of all sorts. Why are these boats there? And what
+    gives them Value? It is simply because the youth of England are fond of
+    rowing. It was not the building of the boats which made the English youth
+    fond of rowing; but their love of rowing which encouraged the builders to
+    build the boats. What value would such boats have among a people whose
+    favorite aphorism is dolce far niente?
+
+29. When we visit the Santa Casa at Loreto, we see the great square in front of
+    the church filled with shops, whose principal wares are waxen models of
+    different parts of the human body, the heart, legs, arms, ears, &c. What
+    gives value to these things? They are meant as offerings to the Virgin, for
+    her supposed kind influence in healing the part of the body they represent.
+    So that the custom which led Horace to offer up his dripping garments to the
+    god of the sea, still flourishes in undiminished vigour among the modern
+    Italians. Would these things have any value among Protestant Englishmen?
+
+In 1846, two children near La Salette, in France, averred that, while tending
+their flocks, the Virgin had suddenly appeared to them, and confided to them a
+secret which they were to tell to no one but the Pope. They were taken to Rome
+
+340 PRINCIPLES OF ECONOMICS. [Chap. V.
+
+and had an interview with Pius IX.—The Roman Catholic Church took the alleged
+miracle under its patronage; medals and crosses were struck in commemoration of
+it; prayers were composed recording the occurrence; a splendid church was built
+near the spot where the Virgin had appeared, leaving behind, as a memento of her
+visit, a spring of water, which has ever since brought in a rental larger than
+that of almost any vineyard in France: and the shrine of La Salette has, in a
+quarter of a century, become as famous as that of Loreto, in spite of the long
+start of the Italian sanctuary. Now, is the rental of the ground where this
+spring is situated due to labour? It is quite clear it is due to the belief of
+the people in the alleged miracle. If this belief were to die off, the value of
+the ground would immediately die off. Need we be surprised that another
+appearance of the Virgin was got up near Lourdes, about 24 miles from Pau,
+in 1859, and that the church and the spring of Lourdes now rival those of La
+Salette? The only wonder is that every parish in France does not get up an
+appearance of the Virgin on its own account, seeing that they are so profitable.
+
+30. We need occupy no more time in shewing that Value results entirely from a
+    state of the mind. "What is aught but as 'tis valued?" says Troilus.* When
+    Locke points to the untutored Indians and shews the miserable state they are
+    in from want of industry, it is plain that it is not so much labour that is
+    wanting among them, because the labour they undergo on occasions is almost
+    incredible, but the desire, or the Demand for the comforts and conveniences
+    of civilized life. What is it that kept the lower Irish, the Highlanders of
+    Scotland, the Southern Italians, and many other people so poor and
+    miserable? Simply the absence of that desire, or the want, of better things.
+    When merchants export their commodities to uncivilized nations, they know
+    well enough that the first thing that must be done is to inspire the people
+    with the desire for their goods. What use is there in offering cotton goods
+    for sale to people who have no desire to be clothed? The same principle runs
+    through everything; in civilized as well as in uncivilized nations. For
+    anything to have Value there must be a demand for it. And is
+
+[§ 26, 30.] DEMAND THE SOLE CAUSE OF VALUE. 341
+
+the Demand always for the most useful and the best things? Every one's experience
+will say No, to such a question. How often are the best and most useful things
+opposed by ignorance, by prejudice, and by hostile interests!
+We conclude, therefore, that it is not labour, but consumption, exchange, or
+Demand, alone that constitutes a thing wealth, and we trace the progress of a
+nation in Wealth, according to their increasing wants and desires. First, the
+demand for the sustenance required by the body, gives value to material
+products, food, clothing, shelter, and fuel. Then as their tastes become
+refined, arises the demand for works of literature, science, and art: for
+painting, for sculpture, for architecture, for the drama, and for music. It is
+the demand of the public alone which makes these things wealth. Hence, in order
+to be wealthy, a people must be first fired with strong and various desires: and
+this shews the great importance in an Economical point of view of national
+education. Heavy taxes can only be borne by an industrious and a wealthy people:
+and the multiplication of wants, multiplies industry, multiplies capital,
+multiplies incomes, multiplies the persons to bear the burden of taxation, and
+renders the nation capable of great achievements, and of taking a leading
+position in the councils of the world.
+
+342 PRINCIPLES OF ECONOMICS. [CHAP. V.
+
+Section III.
+
+ON THE GENERAL LAW OF VALUE: OR THE GENERAL EQUATION OF ECONOMICS.
+
+31. Having in the preceding sections given the Definition of Value, and found
+    that its Form, or Cause, resides exclusively in the Human Mind, the last
+    branch of our inquiry is to determine the General Law of Value; or the
+    General Equation of Economics; that is to discover a single General Law
+    which governs the changes in the exchangeable relations of all Quantities,
+    whatever their nature be.
+
+The acknowledged principles of Inductive Science shew us that there can be but
+one General Law of Value. We have seen in a preceding chapter that there are
+three distinct Species of Economic Quantities, and we have generalized the
+fundamental Conceptions of the Science so as to grasp all these Quantities. Now
+these three species of Quantities can be exchanged in Six different ways. Our
+present object is to investigate a General Equation which shall be applicable to
+all the Six species of exchanges indifferently. The Law which governs the
+exchangeable relations of material products, must equally govern the
+exchangeable relation of debts.
+
+Suppose we make £ the general symbol for an Economic Quantity—that is to say,
+anything whatever whose value may be measured; and in presenting these various
+species of Quantities under the general symbol £, we may say that there are in
+any country, Quantities of this sort,
+
+£ 546, 497, 208. £ 349, 784, 627. £ 804, 932, 712, £ 24, 987, 459. &c., &c., &c.
+
+Now we affirm by virtue of the principle of the Continuity of Science, and by
+the great Algebraical doctrine of the Permanence of Equivalent Forms, that
+whatever can be proved to be true economically of any one of this series of
+Quantities, must be true of them all. No one looking at the series of Economic
+Quantities placed above, could tell what species they were.
+
+[§ 31.] THE GENERAL EQUATION OF ECONOMICS. 343
+
+Some may be land, some corn, some minerals, some ships, some money, some credit,
+some labour, some copyrights, some shares in commercial companies. Now there can
+be but One Cause of Value for them all. We have demonstrated that Demand is the
+single General Cause of the Value of all Economic Quantities; and this at once
+annihilates the false distinctions between the causes of value of different
+species which have been made by Economists.
+
+Having thus obtained these independent Economic Quantities, the purpose of the
+science is to discover the General Law which governs the variations of their
+Exchangeable Relations. And by the principle of the Continuity of Science, this
+Law must be investigated in a manner conformable to the general Theory of
+Variable Quantities in General. For if not, the whole of Mathematical and
+Physical Science is shaken to its foundations.
+
+32. Now let A and B be any two Quantities whatever, supposed perfectly general:
+    it is quite clear that their exchangeable relations are contained in the
+    following limits: —
+
+∞ A = 0 B &c. = &c. 2 A = 1/2 B A = B 1/2 A = 2 B &c. = &c. 0 A = ∞ B
+
+The meaning of which is simply this — Let the exchangeable relation between A
+and B gradually and continuously change from where the greatest possible
+quantity of A will exchange for the least possible quantity of B to where the
+least possible quantity of A will exchange for the greatest possible quantity of
+B.
+
+Now the Law of Continuity quoted above says that a Quantity cannot pass from one
+amount to another by any change of conditions, without passing through all
+intermediate degrees of magnitude according to the intermediate conditions.
+
+Hence we may affirm by virtue of the Law of Continuity—
+
+1.  That if it can be indubitably shewn that any particular Law holds good in
+    the range of prices, that
+
+344 PRINCIPLES OF ECONOMICS. [CHAP. V.
+
+same Law must necessarily hold good at all points throughout the whole range of
+prices.
+
+2.  That as the symbols A and B are perfectly general, if any Law whatever can
+    be proved to hold good in the variation of the exchangeable relations of any
+    two Quantities whatever, that same Law must necessarily hold good in the
+    exchangeable relations of all Quantities whatever.
+
+Thus by the Law of Continuity we are to affirm—
+
+That if any Law whatever can be proved to be true at any one point in the range
+of prices, between any two Quantities whatever, that same Law must necessarily
+be true at all points in the range of prices, and between all quantities
+whatever.
+
+And as a corollary from this we may also affirm—
+
+That if any Law whatever can be proved not to be true with regard to the
+relations of any two Quantities whatever, that Law cannot be a General Law of
+Economics.
+
+No one who understands the principles of philosophical reasoning which are
+universally allowed to be conclusive in other sciences, and wishes to preserve
+that Continuity of the sciences so earnestly insisted upon by Bacon, can fail to
+see that these considerations are true. If it be possible to obtain a general
+philosophical rule, it must be applicable to all cases. It is the very essence
+and genius of the Inductive Philosophy to analyze particular cases, educe
+general rules from them, and shew how they apply to all other cases. It is the
+very test of the truth of rival theories to explain particular cases. There is
+no other way of testing their truth, and accordingly, when two apparently
+plausible theories have been brought to the trial, and one of them has failed to
+account for phenomena, it has invariably been rejected. A true theory,
+therefore, must account for all the phenomena in a science. It must be true in
+all classes of cases and to any extent. A single fact that can be shewn to be
+absolutely irreconcilable with a theory is fatal to it.
 
 

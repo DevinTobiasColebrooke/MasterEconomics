@@ -1,294 +1,318 @@
-It only happens tliat in a groat many cases labour is associated 
-with Value, or is the A&lt;.N*inENT of Value — and how it is so w’ill 
-bo a matter for subsequent inquiry.
+In inany other seieuees it has happened tlmt theorteiS 
+appeared to account lt*r a considerable iiiunber of pienomona, 
+ami liave for a long time been accepted as triiej bnt^^ to 
+tjyne other classes of pbeuoinena were 
+wholly AriM^cbiicUablc.; with’ the received 
+&lt;juehtIy,,d&gt;eTan.ii6: ftec&lt;jssa'ry now^.:;theo4?^:;
 
-12. Now by the laws of Inductive PIiiloso}»liy if we could^ 
-find a siugle case of Value wdiioh was not the result of Labour, 
-that single instance would alone be sulHcient to overthrow the 
-doctrine that Tjabour is the sole Cause of Value. But instead 
-of one instance, we have adduced multitudes of cases. We 
-have slicwm that the greater portion of valuable property is not 
-even associated wdth labour at all.
+fijmj THE OKNEHAL EQUxVTION OF ECONOMICS. 345
 
-In short, there never was any doctrine in science which has 
-received such a crushing and ovcrAvhelming overthrow, as that 
-Labour is the Caxm of Value : and hence we see that that sys- 
-tom bf Econornics which founds its ideas of Wealth and Value 
-on Labour is utterly fallacious.
+comprelwinding the new classes of facts. Of course it was 
+manifestly necessaiy that the new theory sliould absorb all the 
+iacUs accounted ibr by th« old one, and explain them equally 
+well. When this has happened, when it has been proved that 
+the new theory accounts for all the observed facts, the old theory 
+havSi been invariably superseded, and the new one adopted.
 
-31 8 PRINCIPLES OP ECONOMICa (CiLvP. ^V.
+/Precisely the same process of reasoning holds good in Econo- 
+mics. as it is a universally acknowledged principle in
 
-IIL Tho pertinacity with which some writers maintain 
-that all value is duo to Labour, contrary to the evidence of the 
-most glaring hicts. is a strong and strilving instance of Bacon’s 
-Aphorism' — “The human understanding when it has once 
-adopted an opinion (eitlun- as being the received opinion or as 
-being agreeable to itself) draws all things else to sii| 4 )ort and 
-as^rce with it. Ami though there be a greater numl)or and 
-M’^eight of instances to bo found on the other side, yet these It 
-either neglects and &lt;lesj/i&gt;es, or else by some distinction sets 
-aside and rc'jeets ; in order that by this great and pernicious 
-predetermination the authority of its former conclusions may 
-remain iin ioiate . . . But with iar more subtlety does this
+experimental Kcicnco that that law only is llie true one, which 
+explains all the i asi.*s in the sulyect, we lay this down as an 
+uinpiostionable trulli in Economics — •
 
-mischief insinuate itself into |«hilosopliy and tho sciences: in 
-*which tile livst eomdusion colours ami brings into conformity 
-with itself all that come alter, tlioiigh far sounder and better. 
-Besides iudepemlently of that &lt;leligl)t and vanity which I have 
-dciiicrlbed, it is the pr-eulia.r and perpetual error of the human 
-mlellect to bo more mo^ed and oxeite&lt;l by atlirinations tlian by 
-negatives; whereas it ougVit pr&lt;&gt;j)erly to hold itself indiiferently 
-disposed towards both alike. Indeed in the establishment of 
-any true axiom the nc:gati\x». instance is llic more forcible of the 
-two.’’
+That if tiro or more fonns of e:q:&gt;rfysd&lt;}}t irill txplam or 
+accoiirU for antj phruonoma rrpordintf prJee, or the change 
+of prlcCy that form of exjyre.'^Hlon onh/ is to he adopted as 
+the true one^ rnhic/i explains all the phenomena in the science, 
+and not the indlcldual case onlg.
 
-14. In cernsidering the preee&lt;rmg tabhj or cnnrneratiou of 
-Quantities vvlii(di liave Value nvx* observe that the whole class 
-of Immaterial Quantities and the wliole class of Incorporeal 
-Quantities liave Value, but not ]\Iat&lt;TiaIity. ifonce we see 
-evidently tliat Materiality is not necessary to Value, Lfc is only 
-accidentally associated with it in some cases^
+Thus wo affirm by virtue of the Principle of Continuity of 
+Science, aud arguing from tlic analogy of every other physical 
+science, that however varied and complicated the ditferent phe^ 
+nomena of Value may ai))K%‘ir to be, there can by no possibility 
+bo more tlian one grand ('Mi neral Theory of Value, whatever it 
+may be. To suppose tluit the phenomena of tlie science could 
+bo based divers confliciing Theories would be at once to 
+ties troy the Gk^kumty of the science,
 
-15. So also we observe that some tilings wliich have V«alue
+Lord Lauderdale in a work &lt;pio(e&lt;l by Ricardo, and which 
+&lt;?ontainiS lit tie else of any worth, says, ’ that; of two Quantities 
+which may eaeli vary, if 'we supjmse the variation to take place 
+in one.bf thmii iirst, the other rcnniining the same, its Value 
+would be inlluenced by/bi!/^ causes:
 
-may last for ever, like the laml, statues, gems, &lt;&amp;c.: other things 
-may last a very ]‘&gt;ng liMie, like ])ietures, houses, &amp;c. ; others 
-have a constantly diminishing degroc of permanence, or durt*- 
-bility, otlHjrs have only a very short degree of permanence, such 
-as food of various soits: while others, such as theatrical per- 
-formances, and labour of all. sorts perish in the actual production. 
-Kow^ among Bacon’s Prerogative Instances, ho expressly mentions 
-In.^iames of say s nor should extremes
+It \vould Value —
 
-■ Org., liools i.. Aph. IS. * Jffov, Org,^ Booh ii.f 34i
+1 , £*rom a I)iniinutlo}i in Qiianiitg,
 
-§1346.1 UTILITY NOT TQE CAUSE OP VALUE. 319
+2 . irom an Increase of Demaml.
 
-in the lowest degree be less noticed than extremes in the l\5ghesi.” 
-This is the doctrine of the the Lim of ConUmiHy which says that 
-which is true iij) to the limit is true at the limit; so things of 
-Value arc to be mchnled in which the dural)ility is 0, or which 
-perish in the very act of production. Hcncc wc see that Fcr- 
-maiionce, or Durability, is not necessary to Value, it is only the 
-accident of Value.
+It would ill Value —
 
-16. J, B. Say saw that the doctrine tliat all Value arises from 
-labour is untenable, and lie jdaced the Origin, or Source, of 
-Value in Utility ; altliougb lie lias involved Jiimsclf in many self- 
-con tnulictions, as Avo shall hav&lt;^ to sliew Iiercafter.
+id an Increase of Quantity.
 
-The iloctrine that Utility is the Source, Origin, or Cause of 
-Value, is in some respects more spoeioiis than that Labour is the 
-cause of Value ; because there are many useful things, like land, 
-trees, catlh'.', which are not the result of Lal»our at all. But 
-yet relloction will slieAV tliat it is liable to the same fatal olijec- 
-tions as tluit T.abour is the cause of value. For it makes Value 
-some quality of the thing itself, absolute and inherent, as Say 
-says' — Bans quo leuv utllite, leur valeiiv intrinseque soil plus 
-graiulo/’—*' Sa valeiir veelle fuidce sur son utilite,-’ and there- 
-fore of course its viilue cannot vary so long as llio quality 
-reinaius the same.
+2 . IVam a I)iminu^^ of Demand.
 
-Many of the arguments wliich prove that Laliour is not the 
-Form, or the Cause, of Value are obviously apjdicable to the 
-doctrine that Utility is tlie Form of Value.
+Kbw as tiie Quantity w-iU be influenced
 
-Ilie do(‘Xrine tliat Uiilily is tlie cause of Value is more 
-specious in this respect: that for a thing to be useful, it must 
-bo useful to some person. But then there is this fatal defect in 
-tlie doctrine, that wliile the qualities of the thing itself remain 
-exactly the same, tlio same tiling may bo useful at some times 
-and not at others ; and in some places and not in others; and 
-to some persons and not to others. Thus some people smoke, 
-others cannot endure toliaceo; among a nation of smokers 
-a cargo of tobacco Avould have value; among a nation of 
-non-smokers it would have no value. Among a nation of 
-wine drinkers the rich vintages of France and Gemaity 
-have great value; but among Mahomuiedans who obeyed 
-the precepts of their prophet, ora nation of teetotallers, these
+by it i&amp; quite deer tliat the varisitione of
 
-V 58, ,59.
+hy eight independent causes,
 
-320 PRINCIPLES OP ECONOMICa [Chap. V.
+Jff the yriturc dud 0(i^srif vf PhUw |0M2,
 
-products would have no value. In tLo present state of society, 
-cannon and military accoutrements and ironclads have great 
-value ; but if the whole wwld were to adopt the principles of 
-the Society of Friends, these engines of ww would have no 
-value. A tureen full of train oil would be a great delicacy and 
-highly prized among the Esquimaux, but it would probable not 
-have the same value at the Lord Mayor’s dinner. So many 
-nations esteem as delicacies wdiat other nations loathe and 
-abhor.
+340 PRINCIPLES OF ECONOMICS. (CitAV. V.
 
-Again many things may be highly useful and remain the same, 
-and havx' a great value, when some better thing of the same nature 
-comes out, and diniinishes or destroys the value of the first 
-things. Thus our sailing lino of battle ships Avere considered the 
-very acme of jierfection. But steam came in, and in a short 
-time the old sailing liners were of no more value than so much 
-wood and iron. Our screw line of battle ships were then held to 
-be the very nephts ultra of invention ; no one dreamed that any 
-thing could go l;»eyoiid them : but in a very short time another 
-revolution took place, and ironclads superseded the sci’ew liners; 
-and the latter sliared the fate whicli tlu'y, had brought on the 
-sailing slnps. So railroads destroyed the value of coaching 
-property: one book destroys the value of another: one invention 
-destroys tlie value of another.
+and if the*se be eonneotcd in the form of an Algebraical EquaUonj 
+it will manifestly be the true General Etpiation of Economics* 
+This General Equation must tnauifi^stly comprehend the whole 
+science ; and as it contains no loss than EIGHT Independent 
+VariaWes, it at once shews the extremely complicated nature of 
+the science. ^
 
-So the same thing is of use in one place and not in another. 
-An cight-oai’od outrigger is a very useful and valuable thing on 
-the Thames; but of what use, or value, would it be in the Sahara?
+Now Kicardo admits tliis Law to bo true for all monopolized 
+commodities, and for all others during a limited period. But 
+his want of training in Inductive Science prevented him from 
+seeing that if it be true in any one case, it must l)e true in all.
 
-So however useful a thing it may be in itself, an excess of 
-(juantity may depiive it of value. Thus tlic common illustration 
-of water. Nothing is more necessary and useful, but its exces- 
-sive quantity deprives it of value. Corn is also most necessary, 
-but it has often happened in Jigricultural countries which had no 
-means of communication with others, that an excessive quantity 
-of corn has been produced in some years, and has rotted in the 
-ground for w^ant of some people to eat it. So cattle and sheep 
-are in themselves very useful things for human support, but in 
-the Pampas of South America, and in Australia, in former tiines, 
-they multiplied so far beyond the povrers of the people ^to con- 
-sume them that the cattlo were of no value beyond that of their 
-hides, and the sheep of no value except to boil down into tallo w. 
-U has long ago been observed that inar»y things of ho uliUty
+The fact is that the l^aw of Sujqdy an&lt;] DemaTuL of which the 
+above extract from Lord Lauderdale is tlie full &lt;*\[u*ession, is 
+admitted by all Eoononiists to be true wlieii tlie ]&gt;rice of things 
+is very low ; and it is also admitted to be true when the price is 
+very high. No other I.aw whatever l)Ut that of Supply ami 
+Demand operates at the e,vt.rancs of juices: and therefore it is 
+manifest by the ./y7?e of Coidm»Jityy that all iutermediale j)riceH 
+must be governed solely l)y the same Law of Supply and 
+Deinand.
 
-§ 16 .]
+It is (juite manifest tlmt the above is lh (5 trtic General Equa- 
+tion of Economics ; and tlie whole science must be constructed 
+taking that E(]uatioii as the basis.
 
-321
+In obtaining tliis general expression avc have followed the 
+mctiiod usual in all pljysical science. We have obtained tlie In- 
+dqyendcnt Variabhi^ and they are connected by a General Law, 
+or Forraul(f, This insures rcrUxtaff/ to the science. Bnt it is in 
+the last point that the real &lt; 1 if!i(uiity arises, namely in giving 
+cisiou^ or numerical &lt;11 noun ts to the CocMcients, It is dillicult, 
+probaWy impossible, to say^Avhat numerical variations in supply 
+and demand produce certahi numerical variations in price. This 
+lias been attemjded in some cases, as that of covi, but it is. 
+uianifestly impossildc to obtain exact nuinericul data.
 
-UTILITY NOT THK CAUSE OF VALUE.
+It is thivS dlfllculty, or rather let us say tlie entire impossibility 
+of givuiig exact numerical values to the Coefticients, that makes 
+many writers supjiO'^^e it im]&gt;ossible to riiake Economics an exact 
+science. It is sotttetlme.s suj&gt;posed that for a science to bo an 
+‘‘ exact” one, it is rucossary that its Laws be capablo of plied 
+quantitative statement . This however is an crrcnr.yhitib 
+been specially rioticed by Comte, wdio well points out I iKod^
 
-have enormous Value ; and iiicleccl instances of this are so nu- 
-merous and have been so often quoted, that it is quite superfluous 
-to cite them. And indeed it would be difficult to say what 
-the “Utility’’ is of a very large portion of things that have 
-value.
+' fnfyodufitioir
 
-A very^ little reflection will shew that utility is so vague an 
-^xpre.ssion that it cannot be made the basis of value. But there 
-are also a great many things whicli have value, to whicii it would 
-be a great debasement of the word utility to apply it to them at 
-all. The depraved tastes and licentious appetiUvs of too large 
-a portion of mankind confer a Value upon things of the most 
-noxious and mischievous nature. In former times there was 
-undoubtedly, and even now there would be, unless suppressed'by 
-the stern rigour of the Law, a large sale for low and licenlioiis 
-literature and pictures. Tt is impossible to deny that such 
-things Inivo Value, and are Wealth, as long as there is a sale for 
-them, as mueli as the most excellent things : hut would any one 
-debase the word utility by applying it to them ? And y(‘t while 
-such masses of abomination meet a ready and large sale, no 
-Economist can refuse to class them as wealth.
+§ 34, 35/J THIS GENERAL EQUATION OF ECONOMICS. '347 ^
 
-Value, then, like Colour and Sound, exists only in the Human 
-Mind. There is neither Colour, nor Sound, nor Value in nature. 
-To say that a thing is useful is entirely the result of a certain 
-state of mind. Dugald St(?wart has some very [pertinent remarks 
-on a similar subject ‘ — “ To this reference of llie seirsation of 
-colour to the external object, I can ihiiik of nothing so analogous 
-as the feelings we exi)evience in sm veying a library of b&lt;.K)ks. 
-Wo sjH'Jtk of llie volunics piled up on its shelves, as treurSHres or 
-magaunes of the knowledge of past ages; and contemplate 
-them with gratitude and reverence, as inexhaustible sources of 
-instruction and delight to the mind. Even in looking at a page 
-of print, or of manuscript, we arc apt to say, that the ideas we 
-acquire are received by the sense of sight; and we are scarcely 
-conscious of a metaphor, when we employ this language. On 
-such occasions we seldom recollect, that notliing is perceived by 
-the eye but a multitude of black strokes drawn upon whitepaper^ 
-and that it is our owu acquired habits which communicate to 
-these the whole of that siguiflcancy whereby they are
+feremjd between Certainty and precision in science. To consti- 
+tute an exact science it is not necessary that its laws can be 
+ascertained with numerical precision, but only that the reasoning 
+be exact, or certain. lie says that a dangerous prejudice has 
+sprung up that l)ecause (lie precision of diilerent sciences is very 
+unequal, tliat therefore their certainty is so too. This tends 
+nmch to discourage the study of the most difiiciilt. Precision 
+and certainly are perfectly distine*t. An absunl proposition may 
+be very jireeise, as for instance that the angles of a trianglo are 
+equal to iliree right angles. On the otlu^r hand a certain ]&gt;ropo- 
+sition may not be precise, as tliat a man will &lt;Iie. Hence although 
+the ilitferent sciences may vary in precision, that does not atfoct 
+their certainty. This ol)servation applii'S very forcibly to Econo- 
+mics. Many ])ersons are a)&gt;t to desjfise it, and think there is 
+nothing in it because it iloes not bring out its results with the 
+same numerical preciision as tliosc of ^Mathematics. This how* 
+ever is a grievous mistake. In Fa^onomics tlie causes of phe- 
+nomena can 1)0 ascertained with positive certainty, and if WC 
+want to produee any given erteiit, the ]iropoi* metliod of producing 
+it can bo jiointed out w ith absolute certainty. This is all that is 
+necessary to constitute it an exact science; because the method 
+of producing the result being pointed out with certainty, it may 
+be folloAved imtil (lie require*! result be |)Voduced.
 
-^ Fint Prelmimry Dimrtation io the Fneychpadta Bnlamica^ p. 66,
+36. In (ionsidering tlds general Eijuation of Economics we 
+see the application of Itacoifs ajihorism ’ “ That Avhioh in 
+TImory is the. Cai-si 2 in Practice is the Rule.’’ Xo other 
+Quantities but Demand and Supply ap[)ear ou the face of tlie 
+Equation. We therefore learn that no other causes influence 
+Value, or changes of Value, but Intensity of Demand and 
+Limitation 'Of Supply. We learn that neither Labour, nor 
+Cost of I^roduction, nor anything else, can have any 0rect 
+influence on Value; and that if they have any indirectly ^ it 
+can only be by, and tlivoiigli, tlie means of altering the Demand 
+or the Snp})ly: so that no change of Labour, or Cost of Pro- 
+duction, can have any influence on Value, unless they are accom- 
+panied by a diahge in Demand or Supply.
 
-Eighth Edition.
+The great of tlieso considerations will 
+appteir hereafter.
 
-T
+* Noxi. Ory,^ Bk. L, Aj^h. 3.
 
-PRINCIPLES OF ECONOMICS.
+348
 
-[Chap. V.
+PKiNCIPLES OF ECONOmCS.
 
-.^22
+[CtlAP V.
 
-distinguished from the unmeaning scrawling of an infant or a 
-changeling. The knowledge which we conceive to be preserved 
-in books, like the fragrance of a rose, or tho gilding of the 
-clouds, depends for its existence on the relation between the 
-OBJKCT and the PKRCTPIENT MIND; and the only deference 
-between tlie two cases is, that in the one, this relation is the 
-local and temporary eliect of conventional habits; in the other, 
-it is the universal and unohangealde work of nature.^ The art 
-of printing it is to be liopcd will in future render the former 
-relation, as well as tiie latter, coeval (.s’/c; coocpial?) with our 
-species; but in tlio past history of mankind, it is impossible to 
-say how often it may have been dissolved. \Vhfit vestiges cmi 
-now be traced of those scientillc altainments whicli, in early 
-timc.s, drew to Egypt, froni every part of tl»e civilixed world, all 
-those who were anxious to be initiated in the mysteries of 
-philosophy ? The symbols whicli still remain in that celebrated 
-country, inscribed on eternal niomimonts have long lost the 
-correspondent mix ns w liich rcilected U}»on thoni their own 
-intellectual attributes. To us they are useless and silent, and 
-serve only to aU(‘st tlie existence of arts ol' which it is impos- 
-sible to unriddle the nature and the objects.’ .
+36, But iilthougli tliero onn be only oue Gencn^al Theory 
+Avliich governs all cases, yet there may be many phenomena^ and 
+many classes of phoiioinena, in Avhich o^7itr causes may modify, 
+vary, and even overpower and reverse the General Law4 Thus 
+It is a General Law that bodies Avill tail to the earth : but in the 
+special ease of a balloon inflated with gas lighter than air rt wilt 
+ascend from the earth. Now, no (me doubts that the Law of 
+Gravity acts on the balloon to draw it towai^ls the earth : but 
+yet in tins spcicial case, tlie force of the ligliter gas ov^rpowei'S 
+the force of gravity, and makes tlie balloon mcaul through the 
+denser medium.
 
-Variis nunc scvilpla figuris 
-Marmora trunca tamen visuniur, muiaqnc nobis 
-Signa rcpcrloruni tuimur, cts*i(lere reperta.
+On the. Jhauhmental Ohjiction to the liiCiARDO-Mnii, 
+JSvsTKM 0 / Economics.
 
-What has now been remarked with respec-t to written cAa- 
-racters may be extended very nearly to oral Innfjuage, When 
-we lifiteii to the discourse of a public speaker, eloquence and 
-persuasion seem to issue from his lips; and wx‘ are little aware, 
-that vve ourselves infuse the soul into every word that lie utters. 
-The case is exactly the same wdien we enjoy the conversation of 
-a friend. We ascribe the charm entirely to his voice and 
-accents; but without our co-operation its potency Avould vanish, 
-How' very small tho coiii})arative j»roj)ortion is 'which in such 
-cases the words sjioken contribute to the intellectual and moral 
-effect, I have elsewhere endeavoured to shew.”
+37. Wo now come to the fiiiahnmaital philosophical ohjectiou 
+to the liicardo-jMill system of l*«»litical Economy, or Economics, 
+and to the ap]&gt;Uc!itioii of the remarks we made on the Formation 
+of General Axioms’, jmd in the Gern'ral Statement of the Argu- 
+ment in favour of the Tlilrd School of ICconoinists.*
 
-Similar remarks apply very strongly to the word Utility.
+While the Italian Er'onomists, the I*hys:i( ♦crates, and Condil- 
+lac, all held that the Law of Demand and Supply is the great 
+dominating Law of Economies, they felt that some further ex- 
+planation was wainte&lt;l to give this law a more definite expression 
+in figures.
 
-1 It is scarcely necej^sary to remind our readers that since Stewart ^rote thi«, n 
-series of illustrious riicn, ’oejrIriTiing with Young and ChampoUioJi, have nnriddlock 
-the nature end objects of thesit) mysterious symbols ; and thus the percipUrU 
-are again bron^t into ulatlon with theyo signs wliich are now.no longer silent and 
-TuteJest,
+Among sijveial writers who hav'e given an anaiysis of price, 
+Le Trosne shews tliat among the causes which detennine Value, 
+there is a certain lunounl which is indispensable lor ail products, 
+namely, the necessary cost of producing them. This l.m calls* 
+the fundamental price” of }&gt;roducts. Ah the system of the 
+Physiocratefi only ernbraccal the in.aterial products of' tlie earth, 
+their analysis wa.s of course extremely clefective as a geueral 
+Theory of Value.
 
-s 16,17,] UTILITY NOT THE CAUSE OF VALUE.
+Smith began by follow ing very much in the footsteps of the 
+PhysiocratCH, by leading his readers to think that ho considered 
+wealth to be the/‘ annual produce of law! and iaboui^^v^uj^ 
+the Physiocrates called the /‘ifimdamental pricjO of
 
-328
+t ^ * Ofwf, wiii I 9*;
 
-Whether an object has utility de}3en(.ls entirely on the habits 
-of feeUng and the mmclot the person with whom it is 
-brought into relation. While things remain in all respects the 
-same, the fashion or desire for tlieni changes. Things rise and 
-fall in value, without undergoing any change in themselves — the 
-change is in the mind of the public. It is according to the state 
-of the percij)ient niirid that Value i.s shed upon, or dies off from, 
-any object. Locke, in tlie same essay in wdiich he ascribes the 
-value of land to labour, says, § 40 — Gold, silver and diaiiionds 
-are things that iVincy or agreement hath put tljo value on more 
-than 1 ‘oal use, and tlie necessary support of life.'’ Also — “ The 
-invention of money and the tacit agreement of &gt;nen to put a 
-value on it.” Now it is contrary* to true science to make 
-Labour the cause of Value in some cases, and f incy or agree- 
-ment, in others. That destroys the ijtvnmdity of the science. 
-We must search for Bome single cause, 'which is the cause in 
-all oases whatever.
+^ Tj^ 5WfWi i., if 7.
 
-17. Seeing, then, that Labour and Utility altogether fail to 
-stand the test of being the Canm of Value, w hat remains ? Tl)e 
-only thing which ancient 'writers, Aristotle, the author of the 
-ETyxiH^^va\&lt;{ the Roman Lawwers ; in modern limes, the Physio- 
-crates, rimilli, Condillac, Whately, Bastiat, ,1. B. Say, and niany 
-others have observed — ExcuANOEAnnarv. And what does 
-cxchangeahility depend upon? If I offer something for sale, 
-what is necessary in order that it may ha sold? Simply tliat 
-some one else sliould DiorAXo it, Aristotle said long ago that 
-it is xf^eia^ or Demano, that binds society together.
+§ ^37 ] THE RICARt)0-MILL SYSTEM OF ECONOMICS. 349
+
+Smith calls their ‘‘natural price.” He says' that there is in 
+every neighbourhood, or society, a natural rate of rent, a natu- 
+ral rate of wages, and a natural rate of profit, and — “ When the 
+price of any eoiurnodity is neither more nor less than what is 
+sufficient to pay the rent of the land, the wages of labour, and 
+^the profits of the stock employed in raising, preparing, and 
+bringing it to market, according to their natural rates, the com- 
+modity is then sold for what may bo called its natural price.”
+
+In this and several other passages, Smith makes rent a neces- 
+sary part of tlie price of agriculttiral products. The obvious 
+infereiH‘.c of tins doctrine is, that if the lamllonls were to agree 
+to forego tlveir rents, corn would l)o so mucli the. cheaper. But 
+in Muotbor passage Sniitli says that price is the of rent.
+
+The importance of the sulyect and the self-coiitrailictioiKs of 
+Smith, gave rise to great discussions, of which we have given 
+an account, hi tlic chapter on Uenl, and tlierefore they need not 
+be further noticed hero.
+
+liicardo th(?n followed : he divides commodities into *two 
+classes —
+
+Mrst* Those in winch the sn])ply is absolutely limited, and 
+cannot bo increased by human labour, and' theroforc their value 
+cannot bo iouTred by an increased KU]»])ly® — “ Some rare statues, 
+and pictures, scarce books .and iroins, wines of a [»e&lt;ai]iar «:piality, 
+which can only be made from gr.ajio.s grown on a particular soil, 
+of which tliere is a A^erv limited quantity, are all of tins descrip- 
+tion. Their value is wholly iiulepcndeut of the quantity of 
+labour, originally nei^essary to ]&gt;rodiico them, and varies with the 
+varying wealth and inclinations of tlioso who are desirous to 
+possess them.”
+
+Ricardo says that the' value of sucli commodities is exclusively 
+governed by tlie Law of Demand and Supply; ami among this 
+class of commoflities he and Mr. Mill ]d:ice Labour.
+
+Second. Those commodities which can be increased at )vill by 
+human labour without assignable, limit; and tliC jiurport of his 
+work is to investigate the v.aJues of this class of commodities 
+solely; though this expre.ss limitation of his inquiry is quite 
+overlooked by some of bis ardent disiaples.
+
+Ricardo that commodities which can be increased without 
+limitby human indu are divided into two classes:—
+
+\ Lych. 7. * rnndpies^ h, §1.
+
+350 PRINCIPLES OP EC0N031lGa. [Chap. V.
+
+1. Those commoflities wliieh can be increased to any extent re- 
+quired by human labour, at an equal cost of production It is 
+cost of production which must ultimately regulate the price of' 
+commodities, and not as 1ms often been saitl, the proportion ’be- 
+tween the supply and demand : the proportion between supply 
+and demand may indeed, i'or a lime, affect the market vjtlue ot 
+a commodity, until it is su|)pUed in greater or less abundance, 
+according as tlie demand may liave increased or dintinishod ; 
+but; this effect will be only of temporary duration.”
+
+''The opinion that the price of comirn &gt;di ties depends &gt;solcly on 
+the ]iroportiori of suj»ply to ibanand, or demand to su]&gt;ply, has 
+become almost an axiom in ])olitical economy, and has been the 
+source of much error in tliat science.”
+
+He thou quotes the law given above, and says — “ This is true 
+of monopolized commodities, and imleed of the market price of 
+all other commodities for a limited pwriod,”
+
+Commodities which arc monop«)lized either 1)y an individual, 
+or by a eom]&gt;any, var}^ acem-ding to the I^aw wliicli Lord
+
+Lauderdale lias laid down but the prices of coni-
+
+niodities which are subject to competition, and whose quamity 
+may l)e increased in any moderate degree will ultimately depend, 
+not on the stote of clanand and supply^ hut on the increased or 
+diminished cost of t/tdr product ion,
+
+2, TIjosc commodities wliich can be iiKU’cased in quantity at 
+will, but not ]»y equal cost of production, like corn and minerals. 
+An increased (jujuitity of e.orii can always be prcKuired, but tlie 
+increas(‘d rpiantity is always obtained at tui increased cost. In 
+this class of cornnUMlities, Kicardo says tliat the cost of obtain- 
+ing theLast &lt;|ii:mtity produced regulates the price of the wliole 
+quantity purchased, or consumed. This doctrine is fully ex- 
+amined in the cjiapter on Rent.
+
+Mr. Mill has generally adojued and amplified this system, imd 
+added to it some new distinctions of liis own*
+
+3B. Before, however, we notice the additional distjhctiotts 
+which Mr. Mill lias made, vvm ))iust examine an objoctioii which 
+he has taken to the common expression that Value depends 
+the Ratio of Demand and Supply ; and in order that there ipay 
+be no inistake, wtr will give his own words.
+
+■ ■ ■ ■■■ : V'
+
+§ 37, 38 ] MU. MILL ON DEMAND AND SUPPLY. 351
+
+Ho says Those being the three clas.ses, in one or other of 
+which all things that are bought and sold must take their place, 
+we shall consider them in their order. And first, of things 
+absolutely limited in quantity, such as micieut sculptures or 
+pictures.
