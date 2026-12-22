@@ -8,12 +8,12 @@ module Recordable
       ActiveRecord::Base.transaction do
         # 1. Map class name to registry code
         instrument_code = case name
-                          when "PromissoryNote" then 10
-                          when "Bond"           then 20
-                          when "Check"          then 30
-                          when "BankDeposit"    then 40
-                          else raise "Unknown contract class: #{name}"
-                          end
+        when "PromissoryNote" then 10
+        when "Bond"           then 20
+        when "Check"          then 30
+        when "BankDeposit"    then 40
+        else raise "Unknown contract class: #{name}"
+        end
 
         instrument_type = InstrumentRegistry.find_by!(internal_code: instrument_code)
         liquidity_class = LiquidityClassRegistry.find_by!(internal_code: liquidity_class_code)
