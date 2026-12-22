@@ -80,10 +80,10 @@ class CreateMacroEconomicLedger < ActiveRecord::Migration[8.0]
       dir.up do
         # Instrument Types: 10=Note, 20=Bond, 30=Check
         execute "INSERT INTO instrument_registry (internal_code) VALUES (10), (20), (30)"
-        
+
         # Liquidity Classes: 10=Demand Deposit, 20=Revolving, 30=Fixed Term
         execute "INSERT INTO liquidity_class_registry (internal_code) VALUES (10), (20), (30)"
-        
+
         # Account Directions: 1=Right of Action, 2=Duty to Pay
         execute "INSERT INTO account_direction_registry (internal_code) VALUES (1), (2)"
       end
