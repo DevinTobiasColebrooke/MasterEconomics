@@ -32,6 +32,11 @@ rescue ActiveRecord::NoDatabaseError
   ActiveRecord::Tasks::DatabaseTasks.create_current
   ActiveRecord::Migration.maintain_test_schema!
 end
+
+# Load required registry rows (idempotent) so the suite works even after
+# maintain_test_schema! reloads db/schema.rb and wipes the test database.
+Rails.application.load_seed
+
 RSpec.configure do |config|
   # Remove this line if you're not using ActiveRecord or ActiveRecord fixtures
   config.fixture_paths = [
